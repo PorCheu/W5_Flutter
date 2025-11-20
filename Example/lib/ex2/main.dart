@@ -15,7 +15,7 @@ class MyApp extends StatelessWidget {
           title: const Text("Favorite cards"),
         ),
         body: Column(
-          children: const [
+          children: [
             AddToFavorites(),
             AddToFavorites(),
             AddToFavorites(),
@@ -56,7 +56,7 @@ class _AddToFavoritesState extends State<AddToFavorites> {
           child: Row(
             mainAxisAlignment: MainAxisAlignment.spaceEvenly,
             children: [
-              const Expanded(
+              Expanded(
                 flex: 7,
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
